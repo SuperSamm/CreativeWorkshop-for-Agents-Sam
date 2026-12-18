@@ -99,3 +99,4 @@ credit is there.
   the tool's own options — so the tool can be replaced later without changing a single recipe.
 
 Step-by-step for wrapping a tool: [docs/guides/adding-a-provider.md](docs/guides/adding-a-provider.md).
+Step-by-step for writing a recipe: [docs/guides/writing-a-recipe.md](docs/guides/writing-a-recipe.md).

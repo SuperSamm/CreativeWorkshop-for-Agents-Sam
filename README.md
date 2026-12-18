@@ -62,6 +62,7 @@ steps:
 ## Contribute
 [CONTRIBUTING.md](CONTRIBUTING.md) — what you're adding → exactly which folders you touch.
 Wrapping a new tool step by step: [docs/guides/adding-a-provider.md](docs/guides/adding-a-provider.md).
+Building a block out of existing blocks: [docs/guides/writing-a-recipe.md](docs/guides/writing-a-recipe.md).
 
 <!-- pioneers:start -->
 ## Pioneers
